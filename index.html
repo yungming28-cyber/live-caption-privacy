@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>即時翻譯字幕 · 隱私權政策</title>
+  <style>
+    :root { --green: #1d9e75; --green-dark: #085041; --line: #e6e6e2; --bg: #f7f7f4; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: #222;
+      font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.75; font-size: 16px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+    h1 { font-size: 24px; margin: 0 0 4px; }
+    .updated { color: #888; font-size: 14px; margin: 0 0 28px; }
+    h2 {
+      font-size: 19px; margin: 34px 0 10px; padding-bottom: 6px;
+      border-bottom: 2px solid var(--green);
+    }
+    p, li { color: #333; }
+    ul { padding-left: 22px; }
+    li { margin: 4px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 15px; }
+    th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: #f1f1ee; font-weight: 600; }
+    a { color: var(--green-dark); }
+    .highlight {
+      background: #e1f5ee; border-left: 4px solid var(--green);
+      border-radius: 0 8px 8px 0; padding: 14px 18px; margin: 18px 0; font-size: 15px;
+    }
+    code { background: #f1f1ee; border-radius: 4px; padding: 1px 6px; font-size: 14px; }
+    footer { margin-top: 40px; color: #888; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>即時翻譯字幕 — 隱私權政策</h1>
+    <p class="updated">最後更新日期：2026-07-25</p>
+
+    <div class="highlight">
+      <strong>一句話總結：</strong>本擴充套件不設任何自有伺服器，不蒐集、不儲存、不販售你的個人資料。所有資料只留在你的裝置上，僅在你主動開始擷取時，把聲音／文字傳送給你自己選用的第三方服務（Deepgram、DeepL）以完成辨識與翻譯。
+    </div>
+
+    <h2>1. 本政策適用範圍</h2>
+    <p>本政策說明「即時翻譯字幕」Chrome 擴充套件（以下稱「本擴充套件」）如何處理你的資料。安裝或使用本擴充套件，即表示你同意本政策所述之處理方式。</p>
+
+    <h2>2. 我們處理哪些資料、如何處理</h2>
+    <table>
+      <tr><th>資料</th><th>用途</th><th>去向與保存</th></tr>
+      <tr>
+        <td>分頁聲音</td>
+        <td>當你按下「開始」，本擴充套件擷取「目前分頁」的聲音，轉成文字。</td>
+        <td>音訊即時串流至 <strong>Deepgram</strong> 進行語音辨識，<strong>不經過我們的伺服器、不被錄製或儲存</strong>。按下「停止」即結束擷取。</td>
+      </tr>
+      <tr>
+        <td>辨識出的英文文字</td>
+        <td>顯示英文字幕，並送去翻譯。</td>
+        <td>傳送至 <strong>DeepL</strong> 取得繁體中文翻譯，同樣不經過我們的伺服器。</td>
+      </tr>
+      <tr>
+        <td>你的 API 金鑰<br />（Deepgram / DeepL）</td>
+        <td>連線至上述服務。</td>
+        <td>僅以 <code>chrome.storage.local</code> 儲存在<strong>你這台裝置的瀏覽器內</strong>，不會上傳到任何地方。</td>
+      </tr>
+      <tr>
+        <td>逐字稿</td>
+        <td>（需你自行開啟）保存本次中英文逐字稿。</td>
+        <td>僅存到<strong>你電腦的「下載」資料夾</strong>，不會外傳。</td>
+      </tr>
+      <tr>
+        <td>偏好設定<br />（字體、斷句、字幕框位置等）</td>
+        <td>記住你的使用習慣。</td>
+        <td>僅以 <code>chrome.storage.local</code> 儲存在本機。</td>
+      </tr>
+    </table>
+
+    <h2>3. 我們「不」做的事</h2>
+    <ul>
+      <li>不設任何後端伺服器，因此不會蒐集或保存你的聲音、文字、逐字稿或金鑰。</li>
+      <li>不做使用行為分析、不追蹤、不植入廣告或追蹤程式碼。</li>
+      <li>不販售、不出租、不交換你的任何資料。</li>
+      <li>非你主動按下「開始」時，不會擷取任何聲音。</li>
+    </ul>
+
+    <h2>4. 第三方服務</h2>
+    <p>本擴充套件本身不提供辨識與翻譯，而是連線至你自行申請金鑰的下列服務。這些服務對其收到的資料，適用各自的隱私權政策：</p>
+    <ul>
+      <li><strong>Deepgram</strong>（語音辨識）：<a href="https://deepgram.com/privacy" target="_blank" rel="noopener">deepgram.com/privacy</a></li>
+      <li><strong>DeepL</strong>（翻譯）：<a href="https://www.deepl.com/privacy" target="_blank" rel="noopener">deepl.com/privacy</a></li>
+    </ul>
+
+    <h2>5. 權限說明</h2>
+    <ul>
+      <li><code>tabCapture</code>：擷取目前分頁聲音以產生字幕。</li>
+      <li><code>storage</code>：在本機儲存金鑰與偏好設定。</li>
+      <li><code>offscreen</code>：在背景處理聲音串流。</li>
+      <li><code>tabs</code>：得知目前分頁以正確顯示字幕。</li>
+      <li><code>downloads</code>：將逐字稿存到你的下載資料夾、並可開啟該資料夾。</li>
+    </ul>
+
+    <h2>6. 資料保留與刪除</h2>
+    <p>金鑰與設定會保留到你手動清除，或移除本擴充套件為止。你可隨時到設定頁清空金鑰，或在瀏覽器移除本擴充套件以刪除所有本機資料。已存到「下載」資料夾的逐字稿由你自行管理。</p>
+
+    <h2>7. 兒童隱私</h2>
+    <p>本擴充套件並非針對 13 歲以下兒童設計，且不會刻意蒐集其資料。</p>
+
+    <h2>8. 政策變更</h2>
+    <p>本政策如有更新，將修改本頁最上方的「最後更新日期」。重大變更會於商店說明或擴充套件內告知。</p>
+
+    <h2>9. 贊助與付款</h2>
+    <p>本擴充套件<strong>完全免費、所有功能均已開放</strong>，沒有付費解鎖、沒有廣告，也不會因為是否贊助而有任何功能差異。</p>
+    <ul>
+      <li>面板與設定頁中的贊助入口，只是一個<strong>通往外部網站的普通超連結</strong>；本擴充套件本身不處理、不接收、不儲存任何付款資訊（信用卡號、帳單地址等）。</li>
+      <li>贊助由第三方平台 <strong>Gumroad</strong> 處理，適用其自身的隱私權政策：<a href="https://gumroad.com/privacy" target="_blank" rel="noopener">gumroad.com/privacy</a>。</li>
+      <li>贊助款項的<strong>收款方為本擴充套件的開發者（yungming），而非 Google</strong>。Google 不參與此交易，亦不對其負責。</li>
+      <li>贊助是<strong>完全自願</strong>的，不贊助也能永久使用全部功能。</li>
+    </ul>
+
+    <h2>10. 聯絡我們</h2>
+    <p>如對本隱私權政策有任何疑問，請來信：<strong>yungming28@gmail.com</strong></p>
+
+    <footer>
+      本擴充套件由 yungming 開發。辨識由 Deepgram、翻譯由 DeepL 提供，兩者皆由使用者自備金鑰。
+    </footer>
+  </div>
+</body>
+</html>
